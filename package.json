@@ -1,0 +1,23 @@
+{
+  "name": "bv-brc-auth",
+  "version": "1.0.0",
+  "description": "BV-BRC bearer token generation, validation, and Express middleware",
+  "main": "./validateToken.js",
+  "exports": {
+    ".": "./index.js",
+    "./validateToken": "./validateToken.js",
+    "./generateToken": "./generateToken.js",
+    "./middleware/token": "./middleware/token.js",
+    "./userAgent": "./userAgent.js",
+    "./log": "./log.js"
+  },
+  "scripts": {
+    "test": "node --test 'test/unit/*.test.js'"
+  },
+  "dependencies": {
+    "debug": "^2.0.0",
+    "promised-io": "^0.3.4",
+    "uuid": "^11.1.1"
+  },
+  "license": "SEE LICENSE IN LICENSE"
+}
