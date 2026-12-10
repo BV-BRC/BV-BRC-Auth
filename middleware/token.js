@@ -54,3 +54,5 @@ function createTokenMiddleware (opts) {
     }
   }
 }
+
+module.exports = createTokenMiddleware
